@@ -65,7 +65,7 @@ Wat ging goed en wat wil je volgende week anders doen?  alles ging goed en meer 
 Welke nieuwe Unity-concepten of physics-principes kwamen aan bod? get compontents add force
 
 
-[![Watch the video](file:///C:/Users/meldd/Downloads/Bezig%20met%20opnemen%202026-12-02%20210158.mp4)
+[![Watch the video]](file:///C:/Users/meldd/Downloads/Bezig%20met%20opnemen%202026-12-02%20210158.mp4)
 
 ### Week 3
 ... vul elke week verder aan.
