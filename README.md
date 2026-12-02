@@ -64,7 +64,7 @@ Hoe heb je dit technisch opgelost?  me untiy wou het niet doen maar toen had ik 
 Wat ging goed en wat wil je volgende week anders doen?  alles ging goed en meer toevoegen
 Welke nieuwe Unity-concepten of physics-principes kwamen aan bod? get compontents add force
 
-[![Watch the video](https://i.sstatic.net/Vp2cE.png)](https://drive.google.com/file/d/1CSE0rbul-kfd9U0xeZEfqwh-Gs7RCuyP/view?usp=sharing)
+[![Watch the video](https://www.google.com/imgres?q=cat%20png&imgurl=https%3A%2F%2Fimg.magnific.com%2Ffree-psd%2Fcat-isolated-white-background_23-2151133772.jpg%3Fsemt%3Dais_hybrid%26w%3D740%26q%3D80&imgrefurl=https%3A%2F%2Fwww.magnific.com%2Ffree-photos-vectors%2Fcat-png&docid=LTOa42OIcrCn6M&tbnid=vG8CFV3SUCiygM&vet=12ahUKEwiwia_BxLWYAxWTlf0HHUJBEQMQnPAOegQINxAA..i&w=493&h=740&hcb=2&ved=2ahUKEwiwia_BxLWYAxWTlf0HHUJBEQMQnPAOegQINxAA)](https://drive.google.com/file/d/1CSE0rbul-kfd9U0xeZEfqwh-Gs7RCuyP/view?usp=sharing)
 
 ### Week 3
 ... vul elke week verder aan.
