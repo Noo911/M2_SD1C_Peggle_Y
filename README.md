@@ -42,7 +42,7 @@ shooter game/survival game zombies dood te maken
 - **Bovenaan:** schietplek 
 - **Midden:** waar de zombies naar boven klimmen  
 - **Onderaan:** stats
-
+<img width="1408" height="768" alt="Gemini_Generated_Image_82z2p82z2p82z2p8" src="https://github.com/user-attachments/assets/96de4698-930d-4abc-ad96-9befecd33ac7" />
 
 LEVELSCHETS
 ---
@@ -63,9 +63,6 @@ Wat heb je toegevoegd of verbeterd? force zodat je als je space drukt gaat het b
 Hoe heb je dit technisch opgelost?  me untiy wou het niet doen maar toen had ik het wel opgelost
 Wat ging goed en wat wil je volgende week anders doen?  alles ging goed en meer toevoegen
 Welke nieuwe Unity-concepten of physics-principes kwamen aan bod? get compontents add force
-
-<img width="1408" height="768" alt="Gemini_Generated_Image_82z2p82z2p82z2p8" src="https://github.com/user-attachments/assets/96de4698-930d-4abc-ad96-9befecd33ac7" />
-
 
 [![Watch the video](https://drive.google.com/file/d/1bg54atIW9Foj9dTUnPbcLwmPZIXNzeph/view?usp=sharing)](https://drive.google.com/file/d/1CSE0rbul-kfd9U0xeZEfqwh-Gs7RCuyP/view?usp=sharing)
 add force video
