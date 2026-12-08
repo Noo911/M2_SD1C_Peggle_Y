@@ -3,7 +3,7 @@
 ## Intro
 
 
-dit is mijn geweldige game
+dit is mijn peggle game
 
 wat doe je steeds opnieuw in de game | ballen schieten naar objecten en je moet alle orangje ballen af hebben om te winnen
 
