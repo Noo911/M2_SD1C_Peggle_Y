@@ -64,6 +64,9 @@ Hoe heb je dit technisch opgelost?  me untiy wou het niet doen maar toen had ik 
 Wat ging goed en wat wil je volgende week anders doen?  alles ging goed en meer toevoegen
 Welke nieuwe Unity-concepten of physics-principes kwamen aan bod? get compontents add force
 
+
+<img width="1152" height="720" sr"https://drive.google.com/file/d/1l0JYY87WhZzPrn2g9tIzfFQ1jPfQwSIX/view?usp=sharing" />
+
 [![Watch the video](https://drive.google.com/file/d/1bg54atIW9Foj9dTUnPbcLwmPZIXNzeph/view?usp=sharing)](https://drive.google.com/file/d/1CSE0rbul-kfd9U0xeZEfqwh-Gs7RCuyP/view?usp=sharing)
 add force video
 
